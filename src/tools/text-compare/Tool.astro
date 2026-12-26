@@ -1,0 +1,35 @@
+---
+import type { Locale } from '../../i18n/locales';
+import { uiText } from '../../i18n/catalog';
+import Workbench from '../../components/Workbench.astro';
+import en from '../../i18n/ui/en/text-compare.json';
+interface Props {
+  locale: Locale;
+}
+const text = uiText(en, 'text-compare', Astro.props.locale);
+---
+
+<Workbench
+  labels={{
+    reset: text.reset,
+    original: text.original,
+    revised: text.revised,
+    sampleA: text.sampleA,
+    sampleB: text.sampleB,
+    level: text.level,
+    words: text.words,
+    chars: text.chars,
+    lines: text.lines,
+    ignore: text.ignore,
+    limit: text.limit,
+    same: text.same,
+    added: text.added,
+    removed: text.removed,
+    action: text.action,
+    pending: text.pending,
+  }}
+/>
+<script>
+  import { compare } from '../../lib/workbench/compare';
+  compare();
+</script>

@@ -1,0 +1,18 @@
+{
+  "reset": "Reset",
+  "original": "Original text",
+  "revised": "Revised text",
+  "sampleA": "The meeting starts on Monday.",
+  "sampleB": "The meeting starts on Friday.",
+  "level": "Compare by",
+  "words": "Word",
+  "chars": "Character",
+  "lines": "Line",
+  "ignore": "Ignore case",
+  "limit": "Try shorter passages or compare by line. The combined limit is 100000 characters.",
+  "same": "No differences found",
+  "added": "Added sections",
+  "removed": "Deleted sections",
+  "action": "Compare texts",
+  "pending": "Compare to see changes"
+}
